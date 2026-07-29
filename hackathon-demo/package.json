@@ -1,0 +1,10 @@
+{
+  "name": "hackathon-demo-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node init && cd frontend && pnpm dev",
+    "build": "node init && cd frontend && pnpm build",
+    "start": "node init && cd frontend && pnpm start"
+  }
+}
